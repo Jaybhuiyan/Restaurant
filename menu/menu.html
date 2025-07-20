@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tanzi's Restaurant Menu</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <style>
+    body {
+      background-color: #fffaf4;
+    }
+    .restaurant-title {
+      font-size: 3rem;
+      font-weight: bold;
+      color: #dc3545;
+      text-shadow: 2px 2px #ffc107;
+    }
+    .menu-item img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+    .price {
+      font-weight: bold;
+      color: #28a745;
+    }
+  </style>
+</head>
+<body>
+  <div class="container mt-5">
+    <h1 class="text-center restaurant-title mb-4">Tanzi's Restaurant</h1>
+
+    <div class="row row-cols-1 row-cols-md-3 g-4">
+      <!-- Burger -->
+      <div class="col menu-item">
+        <div class="card h-100">
+          <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=800&q=80" class="card-img-top" alt="Burger" />
+          <div class="card-body">
+            <h5 class="card-title">Cheeseburger</h5>
+            <p class="card-text">Grilled beef patty with cheese, lettuce, tomato & special sauce.</p>
+            <p class="price">$8.99</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Falafel -->
+      <div class="col menu-item">
+        <div class="card h-100">
+          <img src="https://images.unsplash.com/photo-1617191518000-7362c2d6e2a6?auto=format&fit=crop&w=800&q=80" class="card-img-top" alt="Falafel" />
+          <div class="card-body">
+            <h5 class="card-title">Falafel <span class="badge bg-secondary">New</span></h5>
+            <p class="card-text">Crispy vegetarian falafel with hummus and tahini sauce.</p>
+            <p class="price">$7.50</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Fries -->
+      <div class="col menu-item">
+        <div class="card h-100">
+          <img src="https://images.unsplash.com/photo-1551459314-5739d4d3d5a0?auto=format&fit=crop&w=800&q=80" class="card-img-top" alt="Fries" />
+          <div class="card-body">
+            <h5 class="card-title">French Fries</h5>
+            <p class="card-text">Golden French fries served with ketchup or garlic aioli.</p>
+            <p class="price">$3.99</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Pizza -->
+      <div class="col menu-item">
+        <div class="card h-100">
+          <img src="https://images.unsplash.com/photo-1601924582975-4b06a5ebd87c?auto=format&fit=crop&w=800&q=80" class="card-img-top" alt="Pizza" />
+          <div class="card-body">
+            <h5 class="card-title">Supreme Pizza</h5>
+            <p class="card-text">Loaded with pepperoni, sausage, peppers, onions, and olives.</p>
+            <p class="price">$12.99</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Margherita -->
+      <div class="col menu-item">
+        <div class="card h-100">
+          <img src="https://images.unsplash.com/photo-1601924638867-3ec5d1f6e482?auto=format&fit=crop&w=800&q=80" class="card-img-top" alt="Margherita Pizza" />
+          <div class="card-body">
+            <h5 class="card-title">Margherita Pizza</h5>
+            <p class="card-text">Classic tomato sauce, mozzarella, and fresh basil.</p>
+            <p class="price">$10.99</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Creamy Pasta -->
+      <div class="col menu-item">
+        <div class="card h-100">
+          <img src="https://images.unsplash.com/photo-1617191518000-7362c2d6e2a6?auto=format&fit=crop&w=800&q=80" class="card-img-top" alt="Creamy Pasta" />
+          <div class="card-body">
+            <h5 class="card-title">Creamy Alfredo Pasta</h5>
+            <p class="card-text">Pasta tossed in rich Alfredo sauce with parmesan.</p>
+            <p class="price">$11.50</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Grilled Chicken -->
+      <div class="col menu-item">
+        <div class="card h-100">
+          <img src="https://images.unsplash.com/photo-1571168540643-304d81674702?auto=format&fit=crop&w=800&q=80" class="card-img-top" alt="Grilled Chicken" />
+          <div class="card-body">
+            <h5 class="card-title">Grilled Chicken</h5>
+            <p class="card-text">Juicy grilled chicken served with steamed vegetables.</p>
+            <p class="price">$13.99</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Coffee -->
+      <div class="col menu-item">
+        <div class="card h-100">
+          <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=800&q=80" class="card-img-top" alt="Coffee" />
+          <div class="card-body">
+            <h5 class="card-title">Fresh Brewed Coffee</h5>
+            <p class="card-text">Hot and aromatic coffee from premium Arabica beans.</p>
+            <p class="price">$2.50</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Smoothie -->
+      <div class="col menu-item">
+        <div class="card h-100">
+          <img src="https://images.unsplash.com/photo-1572441710530-3a8e7d3be3e8?auto=format&fit=crop&w=800&q=80" class="card-img-top" alt="Smoothie" />
+          <div class="card-body">
+            <h5 class="card-title">Strawberry Smoothie</h5>
+            <p class="card-text">Chilled smoothie with strawberries, banana, and yogurt.</p>
+            <p class="price">$4.75</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Ice Cream -->
+      <div class="col menu-item">
+        <div class="card h-100">
+          <img src="https://images.unsplash.com/photo-1601933470928-c9c889adfde2?auto=format&fit=crop&w=800&q=80" class="card-img-top" alt="Ice Cream" />
+          <div class="card-body">
+            <h5 class="card-title">Vanilla Ice Cream</h5>
+            <p class="card-text">Rich and creamy vanilla ice cream with chocolate drizzle.</p>
+            <p class="price">$3.50</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Cake -->
+      <div class="col menu-item">
+        <div class="card h-100">
+          <img src="https://images.unsplash.com/photo-1599785209707-28d8917c710c?auto=format&fit=crop&w=800&q=80" class="card-img-top" alt="Cake" />
+          <div class="card-body">
+            <h5 class="card-title">Chocolate Cake</h5>
+            <p class="card-text">Moist chocolate cake layered with fudge frosting.</p>
+            <p class="price">$4.99</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="text-center mt-5">
+      <button class="btn btn-danger btn-lg">Order Online</button>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
