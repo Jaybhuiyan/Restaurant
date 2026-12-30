@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="640" viewBox="0 0 960 640" role="img" aria-labelledby="title description">
+  <title id="title">Tanzi's kitchen</title>
+  <desc id="description">A warm illustrated place setting on a cream background.</desc>
+  <rect width="960" height="640" fill="#efe9d9"/>
+  <circle cx="480" cy="320" r="205" fill="#fffdf6"/>
+  <circle cx="480" cy="320" r="166" fill="none" stroke="#d7ddc9" stroke-width="8"/>
+  <circle cx="480" cy="320" r="104" fill="#f3c778"/>
+  <path d="M398 318c37-49 90-49 144 0-23 45-47 67-73 67s-49-22-71-67Z" fill="#e98251"/>
+  <path d="M425 296c23-25 46-33 68-22m-44 51c18 15 42 17 68 2m-30-62 7-20" fill="none" stroke="#fff6e2" stroke-linecap="round" stroke-width="9"/>
+  <path d="M274 183c-21 27-32 58-32 93m0 0c0 26 15 43 32 43s32-17 32-43m-32 0v138m414-231c-22 40-31 77-31 113m0 0v118m0-118c0-23 15-39 31-39s31 16 31 39v118" fill="none" stroke="#537c60" stroke-linecap="round" stroke-width="14"/>
+  <circle cx="753" cy="155" r="9" fill="#e98251"/>
+  <circle cx="204" cy="445" r="8" fill="#e98251"/>
+</svg>

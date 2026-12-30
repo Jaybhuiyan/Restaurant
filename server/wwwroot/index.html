@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Fresh, satisfying food from Tanzi's Restaurant. Browse the menu and place a pickup or delivery order.">
+  <meta name="theme-color" content="#172b25">
+  <title>Tanzi's Restaurant | Fresh food, made with care</title>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="/css/site.css?v=2">
+  <script src="/js/app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="/" aria-label="Tanzi's Restaurant home">
+      <span class="brand-mark" aria-hidden="true">T</span>
+      <span class="brand-name">tanzi's<span>RESTAURANT &amp; KITCHEN</span></span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#menu">Menu</a>
+      <a href="#our-story">Our story</a>
+      <a class="manager-link" href="/manager.html">Manager</a>
+      <a class="nav-order" href="#order">Order online <span aria-hidden="true">↗</span></a>
+    </nav>
+    <button class="mobile-menu-toggle" id="mobile-menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false">☰</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> GOOD FOOD, GOOD COMPANY</p>
+        <h1>A little more<br><em>joy</em> on your plate.</h1>
+        <p class="hero-description">Thoughtful ingredients, familiar favorites, and a table that always has room for one more.</p>
+        <div class="hero-actions">
+          <a class="button button-light" href="#menu">Explore the menu <span aria-hidden="true">↓</span></a>
+          <span class="hero-note">Made fresh. Served with heart.</span>
+        </div>
+        <div class="hero-stats" aria-label="Restaurant highlights">
+          <div><strong>13</strong><span>kitchen favorites</span></div>
+          <div><strong>4.9<span class="star">★</span></strong><span>guest-loved flavors</span></div>
+          <div><strong>Fresh</strong><span>every single day</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-photo-wrap">
+          <img class="hero-photo" src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&amp;fit=crop&amp;w=1200&amp;q=88" alt="A table filled with freshly prepared food" fetchpriority="high">
+          <div class="hero-photo-shade"></div>
+        </div>
+        <div class="hero-sticker"><span>FRESH<br>FROM OUR<br>KITCHEN</span><span class="sticker-star" aria-hidden="true">✳</span></div>
+        <div class="hero-caption"><span class="caption-dot"></span> A neighborhood table since day one</div>
+      </div>
+    </section>
+
+    <section class="menu-section section-wrap" id="menu">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow eyebrow-dark"><span class="eyebrow-line"></span> SOMETHING FOR EVERY CRAVING</p>
+          <h2>Our <em>menu</em></h2>
+        </div>
+        <p class="section-intro">The good stuff, made from scratch and ready for your table.</p>
+      </div>
+
+      <div class="menu-toolbar">
+        <div class="category-filters" id="category-filters" aria-label="Filter menu by category"></div>
+        <p class="menu-count" id="menu-count" aria-live="polite"></p>
+      </div>
+      <div class="menu-grid" id="menu-grid" aria-live="polite">
+        <div class="loading-state"><span class="loading-spinner" aria-hidden="true"></span>Setting the table...</div>
+      </div>
+      <p class="menu-error" id="menu-error" role="status" hidden></p>
+    </section>
+
+    <section class="order-section" id="order">
+      <div class="section-wrap">
+        <div class="section-heading order-heading">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line"></span> YOUR TABLE, YOUR WAY</p>
+            <h2>Make it an <em>order.</em></h2>
+          </div>
+          <p class="section-intro">Choose your favorites and we'll get them ready. No payment is collected in this demo.</p>
+        </div>
+
+        <div class="checkout-layout">
+          <section class="checkout-card cart-card" aria-labelledby="cart-title">
+            <div class="card-heading">
+              <div><span class="step-number">01</span><h3 id="cart-title">Your basket</h3></div>
+              <span class="cart-count" id="cart-count">0 items</span>
+            </div>
+            <div class="cart-items" id="cart-items">
+              <p class="cart-empty">Your basket is waiting for something delicious.</p>
+            </div>
+            <div class="cart-total">
+              <span>Estimated total</span>
+              <strong id="cart-total">$0.00</strong>
+            </div>
+            <p class="cart-footnote">Taxes, if applicable, are not included in this demo total.</p>
+          </section>
+
+          <section class="checkout-card form-card" aria-labelledby="details-title">
+            <div class="card-heading">
+              <div><span class="step-number">02</span><h3 id="details-title">Order details</h3></div>
+            </div>
+            <form id="order-form" novalidate>
+              <div class="form-grid">
+                <label class="field field-wide">Your name
+                  <input name="customerName" autocomplete="name" maxlength="100" required placeholder="e.g. Alex Morgan">
+                </label>
+                <label class="field">Phone number
+                  <input name="phone" type="tel" autocomplete="tel" maxlength="30" required placeholder="(555) 010-1234">
+                </label>
+                <label class="field">Email <span class="optional">(optional)</span>
+                  <input name="email" type="email" autocomplete="email" maxlength="254" placeholder="you@example.com">
+                </label>
+                <label class="field field-wide">How would you like your order?
+                  <select name="fulfillment" id="fulfillment" required>
+                    <option value="Pickup">Pick up at the restaurant</option>
+                    <option value="Delivery">Delivery</option>
+                  </select>
+                </label>
+                <label class="field field-wide" id="address-field" hidden>Delivery address
+                  <input name="address" id="delivery-address" autocomplete="street-address" maxlength="300" placeholder="Street address, city, postal code">
+                </label>
+                <label class="field field-wide">Anything else? <span class="optional">(optional)</span>
+                  <textarea name="notes" rows="3" maxlength="1000" placeholder="Allergies or notes for our kitchen"></textarea>
+                </label>
+              </div>
+              <button class="button button-primary submit-order" id="submit-order" type="submit">Place order <span aria-hidden="true">→</span></button>
+              <p class="form-message" id="order-message" role="status" aria-live="polite"></p>
+              <p class="privacy-note">This demo stores your order locally in the restaurant database. It does not process payments.</p>
+            </form>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <section class="story-section section-wrap" id="our-story">
+      <div class="story-mark" aria-hidden="true">T<span>✳</span></div>
+      <div>
+        <p class="eyebrow eyebrow-dark"><span class="eyebrow-line"></span> FROM OUR KITCHEN TO YOURS</p>
+        <h2>Good food brings<br><em>us together.</em></h2>
+      </div>
+      <p class="story-copy">At Tanzi's, the best ingredient is always a little care. We bring bright flavors, generous portions, and a warm welcome to every meal.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand brand-footer" href="/">
+      <span class="brand-mark" aria-hidden="true">T</span>
+      <span class="brand-name">tanzi's<span>RESTAURANT &amp; KITCHEN</span></span>
+    </a>
+    <p>Made with care. Shared with joy.</p>
+    <a href="/manager.html">Manager sign in <span aria-hidden="true">↗</span></a>
+  </footer>
+</body>
+</html>

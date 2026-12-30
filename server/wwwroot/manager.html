@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#172b25">
+  <title>Manager | Tanzi's Restaurant</title>
+  <link rel="stylesheet" href="/css/site.css?v=2">
+  <script src="/js/manager.js" defer></script>
+</head>
+<body class="manager-body">
+  <header class="site-header manager-header">
+    <a class="brand" href="/" aria-label="Tanzi's Restaurant home">
+      <span class="brand-mark" aria-hidden="true">T</span>
+      <span class="brand-name">tanzi's<span>MANAGER CONSOLE</span></span>
+    </a>
+    <nav class="main-nav" aria-label="Manager navigation">
+      <a href="/">View restaurant</a>
+      <button class="text-button" id="logout-button" type="button" hidden>Sign out</button>
+    </nav>
+  </header>
+
+  <main class="manager-main">
+    <section class="manager-login-card" id="login-panel">
+      <p class="eyebrow eyebrow-dark"><span class="eyebrow-line"></span> STAFF ACCESS</p>
+      <h1>Welcome <em>back.</em></h1>
+      <p class="muted-copy">Sign in to update the menu and keep an eye on incoming orders.</p>
+      <form id="login-form" class="manager-login-form">
+        <label class="field">Username
+          <input name="username" autocomplete="username" required value="manager">
+        </label>
+        <label class="field">Password
+          <input name="password" type="password" autocomplete="current-password" required>
+        </label>
+        <label class="remember-label"><input name="rememberMe" type="checkbox"> Keep me signed in on this device</label>
+        <button class="button button-primary" type="submit">Sign in <span aria-hidden="true">→</span></button>
+        <p class="form-message" id="login-message" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section class="manager-dashboard" id="dashboard" hidden>
+      <div class="dashboard-heading">
+        <div>
+          <p class="eyebrow eyebrow-dark"><span class="eyebrow-line"></span> RESTAURANT OPERATIONS</p>
+          <h1>Manager <em>dashboard</em></h1>
+        </div>
+        <button class="button button-outline" id="refresh-dashboard" type="button">Refresh dashboard <span aria-hidden="true">↻</span></button>
+      </div>
+
+      <div class="dashboard-stats" id="dashboard-stats">
+        <article class="stat-card"><span>Available dishes</span><strong id="stat-available">—</strong></article>
+        <article class="stat-card"><span>Today's orders</span><strong id="stat-orders">—</strong></article>
+        <article class="stat-card"><span>Orders to prepare</span><strong id="stat-pending">—</strong></article>
+      </div>
+
+      <div class="manager-tabs" role="tablist" aria-label="Manager sections">
+        <button class="manager-tab active" id="tab-menu" type="button" role="tab" aria-selected="true" aria-controls="menu-panel">Menu management</button>
+        <button class="manager-tab" id="tab-orders" type="button" role="tab" aria-selected="false" aria-controls="orders-panel">Incoming orders <span class="tab-count" id="orders-tab-count">0</span></button>
+      </div>
+
+      <section class="manager-panel" id="menu-panel" role="tabpanel" aria-labelledby="tab-menu">
+        <div class="panel-heading">
+          <div><h2>Menu items</h2><p class="muted-copy">Add dishes, update details, or temporarily remove an item from the public menu.</p></div>
+          <button class="button button-primary" id="new-item-button" type="button"><span aria-hidden="true">＋</span> Add a dish</button>
+        </div>
+        <form class="menu-editor" id="menu-form" hidden>
+          <div class="editor-heading"><div><p class="eyebrow eyebrow-dark">MENU EDITOR</p><h3 id="editor-title">Add a dish</h3></div><button class="icon-button" id="cancel-edit" type="button" aria-label="Close editor">×</button></div>
+          <input name="id" type="hidden">
+          <div class="form-grid">
+            <label class="field">Dish name
+              <input name="name" required minlength="2" maxlength="80">
+            </label>
+            <label class="field">Category
+              <input name="category" required minlength="2" maxlength="40" placeholder="Mains, Sides, Desserts, Drinks">
+            </label>
+            <label class="field field-wide">Description
+              <textarea name="description" rows="2" required minlength="5" maxlength="400"></textarea>
+            </label>
+            <label class="field">Price
+              <input name="price" type="number" min="0.01" max="1000" step="0.01" required>
+            </label>
+            <label class="field">Image URL
+              <input name="imageUrl" type="url" required placeholder="https://...">
+            </label>
+          </div>
+          <label class="remember-label"><input name="isAvailable" type="checkbox" checked> Available on the public menu</label>
+          <div class="editor-actions"><button class="button button-primary" type="submit" id="save-menu-item">Save dish</button><button class="button button-outline" id="cancel-edit-secondary" type="button">Cancel</button></div>
+          <p class="form-message" id="menu-form-message" role="status" aria-live="polite"></p>
+        </form>
+        <div class="manager-menu-grid" id="manager-menu-grid"><p class="loading-state">Loading menu...</p></div>
+      </section>
+
+      <section class="manager-panel" id="orders-panel" role="tabpanel" aria-labelledby="tab-orders" hidden>
+        <div class="panel-heading"><div><h2>Incoming orders</h2><p class="muted-copy">Review orders and update their kitchen status.</p></div></div>
+        <div class="orders-list" id="orders-list"><p class="loading-state">Loading orders...</p></div>
+      </section>
+      <p class="manager-message form-message" id="dashboard-message" role="status" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <footer class="site-footer manager-footer">
+    <a class="brand brand-footer" href="/">
+      <span class="brand-mark" aria-hidden="true">T</span>
+      <span class="brand-name">tanzi's<span>RESTAURANT &amp; KITCHEN</span></span>
+    </a>
+    <p>Restaurant operations, made simpler.</p>
+    <a href="/">Back to the menu <span aria-hidden="true">↗</span></a>
+  </footer>
+</body>
+</html>
