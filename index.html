@@ -1,176 +1,160 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Tanzi's Restaurant Menu</title>
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
-  <style>
-    h1 {
-      color: #d63384;
-      font-size: 3rem;
-      font-weight: bold;
-    }
-    .card-title {
-      font-weight: bold;
-      color: #343a40;
-    }
-    .price {
-      font-size: 1.2rem;
-      font-weight: bold;
-      color: #198754;
-    }
-  </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore Tanzi's Restaurant's responsive menu and interactive ordering preview.">
+  <meta name="theme-color" content="#172b25">
+  <title>Tanzi's Restaurant | Fresh food, made with care</title>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="preview/css/site.css?v=1">
+  <script src="preview/js/app.js" defer></script>
 </head>
 <body>
-  <div class="container mt-5">
-    <h1 class="text-center mb-5">Welcome to Tanzi's Restaurant</h1>
+  <header class="site-header">
+    <a class="brand" href="./" aria-label="Tanzi's Restaurant home">
+      <span class="brand-mark" aria-hidden="true">T</span>
+      <span class="brand-name">tanzi's<span>RESTAURANT &amp; KITCHEN</span></span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#menu">Menu</a>
+      <a href="#our-story">Our story</a>
+      <a class="manager-link" href="https://github.com/Jaybhuiyan/Restaurant" target="_blank" rel="noreferrer">Source code</a>
+      <a class="nav-order" href="#order">Order online <span aria-hidden="true">↗</span></a>
+    </nav>
+    <button class="mobile-menu-toggle" id="mobile-menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false">☰</button>
+  </header>
 
-    <div class="row g-4">
-      <!-- Burger -->
-      <div class="col-md-4">
-        <div class="card h-100">
-          <img src="https://images.unsplash.com/photo-1550547660-d9450f859349" class="card-img-top" alt="Burger">
-          <div class="card-body">
-            <h5 class="card-title">Burger</h5>
-            <p class="card-text">Juicy beef patty, cheddar cheese, lettuce, tomato, and special sauce.</p>
-            <p class="price">$9.99</p>
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> GOOD FOOD, GOOD COMPANY</p>
+        <h1>A little more<br><em>joy</em> on your plate.</h1>
+        <p class="hero-description">Thoughtful ingredients, familiar favorites, and a table that always has room for one more.</p>
+        <div class="hero-actions">
+          <a class="button button-light" href="#menu">Explore the menu <span aria-hidden="true">↓</span></a>
+          <span class="hero-note">Portfolio preview · made fresh with care.</span>
+        </div>
+        <div class="hero-stats" aria-label="Restaurant highlights">
+          <div><strong>13</strong><span>kitchen favorites</span></div>
+          <div><strong>4.9<span class="star">★</span></strong><span>guest-loved flavors</span></div>
+          <div><strong>Fresh</strong><span>every single day</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-photo-wrap">
+          <img class="hero-photo" src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&amp;fit=crop&amp;w=1200&amp;q=88" alt="A table filled with freshly prepared food" fetchpriority="high">
+          <div class="hero-photo-shade"></div>
+        </div>
+        <div class="hero-sticker"><span>FRESH<br>FROM OUR<br>KITCHEN</span><span class="sticker-star" aria-hidden="true">✳</span></div>
+        <div class="hero-caption"><span class="caption-dot"></span> A neighborhood table since day one</div>
+      </div>
+    </section>
+
+    <section class="menu-section section-wrap" id="menu">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow eyebrow-dark"><span class="eyebrow-line"></span> SOMETHING FOR EVERY CRAVING</p>
+          <h2>Our <em>menu</em></h2>
+        </div>
+        <p class="section-intro">The good stuff, made from scratch and ready for your table.</p>
+      </div>
+
+      <div class="menu-toolbar">
+        <div class="category-filters" id="category-filters" aria-label="Filter menu by category"></div>
+        <p class="menu-count" id="menu-count" aria-live="polite"></p>
+      </div>
+      <div class="menu-grid" id="menu-grid" aria-live="polite">
+        <div class="loading-state"><span class="loading-spinner" aria-hidden="true"></span>Setting the table...</div>
+      </div>
+      <p class="menu-error" id="menu-error" role="status" hidden></p>
+    </section>
+
+    <section class="order-section" id="order">
+      <div class="section-wrap">
+        <div class="section-heading order-heading">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line"></span> YOUR TABLE, YOUR WAY</p>
+            <h2>Make it an <em>order.</em></h2>
           </div>
+          <p class="section-intro">Build a sample basket and explore the ordering experience. This portfolio preview does not accept orders.</p>
+        </div>
+
+        <aside class="preview-disclaimer" role="note">
+          <strong>Static portfolio preview.</strong> Please use sample details only. Form data is not sent or saved.
+          <a href="https://github.com/Jaybhuiyan/Restaurant" target="_blank" rel="noreferrer">Explore the ASP.NET Core and SQL Server source</a>
+        </aside>
+
+        <div class="checkout-layout">
+          <section class="checkout-card cart-card" aria-labelledby="cart-title">
+            <div class="card-heading">
+              <div><span class="step-number">01</span><h3 id="cart-title">Your basket</h3></div>
+              <span class="cart-count" id="cart-count">0 items</span>
+            </div>
+            <div class="cart-items" id="cart-items">
+              <p class="cart-empty">Your basket is waiting for something delicious.</p>
+            </div>
+            <div class="cart-total">
+              <span>Estimated total</span>
+              <strong id="cart-total">$0.00</strong>
+            </div>
+            <p class="cart-footnote">Taxes, if applicable, are not included in this demo total.</p>
+          </section>
+
+          <section class="checkout-card form-card" aria-labelledby="details-title">
+            <div class="card-heading">
+              <div><span class="step-number">02</span><h3 id="details-title">Order details</h3></div>
+            </div>
+            <form id="order-form" novalidate>
+              <div class="form-grid">
+                <label class="field field-wide">Your name
+                  <input name="customerName" autocomplete="name" maxlength="100" required placeholder="e.g. Alex Morgan">
+                </label>
+                <label class="field">Phone number
+                  <input name="phone" type="tel" autocomplete="tel" maxlength="30" required placeholder="(555) 010-1234">
+                </label>
+                <label class="field">Email <span class="optional">(optional)</span>
+                  <input name="email" type="email" autocomplete="email" maxlength="254" placeholder="you@example.com">
+                </label>
+                <label class="field field-wide">How would you like your order?
+                  <select name="fulfillment" id="fulfillment" required>
+                    <option value="Pickup">Pick up at the restaurant</option>
+                    <option value="Delivery">Delivery</option>
+                  </select>
+                </label>
+                <label class="field field-wide" id="address-field" hidden>Delivery address
+                  <input name="address" id="delivery-address" autocomplete="street-address" maxlength="300" placeholder="Street address, city, postal code">
+                </label>
+                <label class="field field-wide">Anything else? <span class="optional">(optional)</span>
+                  <textarea name="notes" rows="3" maxlength="1000" placeholder="Allergies or notes for our kitchen"></textarea>
+                </label>
+              </div>
+              <button class="button button-primary submit-order" id="submit-order" type="submit">Place order <span aria-hidden="true">→</span></button>
+              <p class="form-message" id="order-message" role="status" aria-live="polite"></p>
+              <p class="privacy-note">Demo only: do not enter real personal information. Nothing is transmitted or stored, and no order is placed.</p>
+            </form>
+          </section>
         </div>
       </div>
+    </section>
 
-      <!-- Falafel -->
-      <div class="col-md-4">
-        <div class="card h-100">
-          <img src="https://images.unsplash.com/photo-1592415486686-4e6eabdd94b3" class="card-img-top" alt="Falafel">
-          <div class="card-body">
-            <h5 class="card-title">Falafel <span class="badge bg-secondary">New</span></h5>
-            <p class="card-text">Crispy falafel balls with tahini sauce and pita bread.</p>
-            <p class="price">$8.50</p>
-          </div>
-        </div>
+    <section class="story-section section-wrap" id="our-story">
+      <div class="story-mark" aria-hidden="true">T<span>✳</span></div>
+      <div>
+        <p class="eyebrow eyebrow-dark"><span class="eyebrow-line"></span> FROM OUR KITCHEN TO YOURS</p>
+        <h2>Good food brings<br><em>us together.</em></h2>
       </div>
+      <p class="story-copy">At Tanzi's, the best ingredient is always a little care. We bring bright flavors, generous portions, and a warm welcome to every meal.</p>
+    </section>
+  </main>
 
-      <!-- Fries -->
-      <div class="col-md-4">
-        <div class="card h-100">
-          <img src="https://images.unsplash.com/photo-1551459314-5739d4d3d5a0" class="card-img-top" alt="Fries">
-          <div class="card-body">
-            <h5 class="card-title">French Fries</h5>
-            <p class="card-text">Golden, crispy fries served with ketchup or mayo.</p>
-            <p class="price">$3.99</p>
-          </div>
-        </div>
-      </div>
-
-      <!-- Pizza -->
-      <div class="col-md-4">
-        <div class="card h-100">
-          <img src="https://images.unsplash.com/photo-1601924582975-4b06a5ebd87c" class="card-img-top" alt="Pizza">
-          <div class="card-body">
-            <h5 class="card-title">Pizza</h5>
-            <p class="card-text">Custom toppings on hand-tossed crust with mozzarella cheese.</p>
-            <p class="price">$11.99</p>
-          </div>
-        </div>
-      </div>
-
-      <!-- Margherita -->
-      <div class="col-md-4">
-        <div class="card h-100">
-          <img src="https://images.unsplash.com/photo-1601924638867-3ec5d1f6e482" class="card-img-top" alt="Margherita Pizza">
-          <div class="card-body">
-            <h5 class="card-title">Margherita Pizza</h5>
-            <p class="card-text">Fresh tomato, mozzarella, basil, and olive oil.</p>
-            <p class="price">$10.99</p>
-          </div>
-        </div>
-      </div>
-
-      <!-- Pasta -->
-      <div class="col-md-4">
-        <div class="card h-100">
-          <img src="https://images.unsplash.com/photo-1617191518000-7362c2d6e2a6" class="card-img-top" alt="Pasta">
-          <div class="card-body">
-            <h5 class="card-title">Pasta Alfredo</h5>
-            <p class="card-text">Creamy Alfredo sauce with fettuccine and grilled chicken.</p>
-            <p class="price">$12.50</p>
-          </div>
-        </div>
-      </div>
-
-      <!-- Grilled Chicken -->
-      <div class="col-md-4">
-        <div class="card h-100">
-          <img src="https://images.unsplash.com/photo-1571168540643-304d81674702" class="card-img-top" alt="Grilled Chicken">
-          <div class="card-body">
-            <h5 class="card-title">Grilled Chicken</h5>
-            <p class="card-text">Seasoned chicken breast grilled to perfection with sides.</p>
-            <p class="price">$13.99</p>
-          </div>
-        </div>
-      </div>
-
-      <!-- Ice Cream -->
-      <div class="col-md-4">
-        <div class="card h-100">
-          <img src="https://images.unsplash.com/photo-1601933470928-c9c889adfde2" class="card-img-top" alt="Ice Cream">
-          <div class="card-body">
-            <h5 class="card-title">Ice Cream</h5>
-            <p class="card-text">Vanilla, chocolate, strawberry, and seasonal flavors.</p>
-            <p class="price">$4.50</p>
-          </div>
-        </div>
-      </div>
-
-      <!-- Cake -->
-      <div class="col-md-4">
-        <div class="card h-100">
-          <img src="https://images.unsplash.com/photo-1599785209707-28d8917c710c" class="card-img-top" alt="Cake">
-          <div class="card-body">
-            <h5 class="card-title">Chocolate Cake</h5>
-            <p class="card-text">Rich and moist chocolate cake with fudge frosting.</p>
-            <p class="price">$5.25</p>
-          </div>
-        </div>
-      </div>
-
-      <!-- Coffee -->
-      <div class="col-md-4">
-        <div class="card h-100">
-          <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93" class="card-img-top" alt="Coffee">
-          <div class="card-body">
-            <h5 class="card-title">Coffee</h5>
-            <p class="card-text">Freshly brewed coffee: espresso, cappuccino, latte.</p>
-            <p class="price">$2.99</p>
-          </div>
-        </div>
-      </div>
-
-      <!-- Smoothie -->
-      <div class="col-md-4">
-        <div class="card h-100">
-          <img src="https://images.unsplash.com/photo-1572441710530-3a8e7d3be3e8" class="card-img-top" alt="Smoothie">
-          <div class="card-body">
-            <h5 class="card-title">Fruit Smoothie</h5>
-            <p class="card-text">Blend of banana, strawberry, mango, and yogurt.</p>
-            <p class="price">$4.75</p>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- Order Button -->
-    <div class="row mt-5">
-      <div class="col-12">
-        <div class="text-center">
-          <button type="button" class="btn btn-lg btn-success">Order Online</button>
-        </div>
-      </div>
-    </div>
-
-  </div>
-
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <footer class="site-footer">
+    <a class="brand brand-footer" href="./">
+      <span class="brand-mark" aria-hidden="true">T</span>
+      <span class="brand-name">tanzi's<span>RESTAURANT &amp; KITCHEN</span></span>
+    </a>
+    <p>Made with care. Shared with joy.</p>
+    <a href="https://github.com/Jaybhuiyan/Restaurant" target="_blank" rel="noreferrer">Full-stack source code <span aria-hidden="true">↗</span></a>
+  </footer>
 </body>
 </html>

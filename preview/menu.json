@@ -1,0 +1,106 @@
+[
+  {
+    "id": 10,
+    "name": "Chocolate Fudge Cake",
+    "category": "Desserts",
+    "description": "Rich chocolate cake layered with silky fudge frosting.",
+    "price": 8.5,
+    "imageUrl": "https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=960&q=82"
+  },
+  {
+    "id": 11,
+    "name": "Classic Tiramisu",
+    "category": "Desserts",
+    "description": "Espresso-soaked sponge, mascarpone cream, and cocoa.",
+    "price": 8,
+    "imageUrl": "https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?auto=format&fit=crop&w=960&q=82"
+  },
+  {
+    "id": 12,
+    "name": "Fresh Lemonade",
+    "category": "Drinks",
+    "description": "Freshly squeezed lemons, a hint of mint, and sparkling water.",
+    "price": 4.5,
+    "imageUrl": "https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=960&q=82"
+  },
+  {
+    "id": 13,
+    "name": "House Cold Brew",
+    "category": "Drinks",
+    "description": "Slow-steeped coffee served chilled over ice.",
+    "price": 5,
+    "imageUrl": "https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=960&q=82"
+  },
+  {
+    "id": 4,
+    "name": "Chicken Alfredo",
+    "category": "Mains",
+    "description": "Fettuccine tossed in creamy parmesan sauce with grilled chicken.",
+    "price": 17.5,
+    "imageUrl": "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=960&q=82"
+  },
+  {
+    "id": 6,
+    "name": "Crispy Chicken Wings",
+    "category": "Mains",
+    "description": "Golden wings tossed in your choice of tangy or smoky sauce.",
+    "price": 15,
+    "imageUrl": "https://images.unsplash.com/photo-1527477396000-e27163b481c2?auto=format&fit=crop&w=960&q=82"
+  },
+  {
+    "id": 2,
+    "name": "Crispy Falafel Bowl",
+    "category": "Mains",
+    "description": "Herb falafel, warm grains, cucumber, tomato, and lemon tahini.",
+    "price": 12,
+    "imageUrl": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=960&q=82"
+  },
+  {
+    "id": 5,
+    "name": "Grilled Salmon Plate",
+    "category": "Mains",
+    "description": "Grilled salmon with seasonal vegetables and herbed rice.",
+    "price": 21,
+    "imageUrl": "https://images.unsplash.com/photo-1467003909585-2f8a72700288?auto=format&fit=crop&w=960&q=82"
+  },
+  {
+    "id": 3,
+    "name": "Pepperoni Pizza",
+    "category": "Mains",
+    "description": "Stone-baked dough, mozzarella, tomato, and spicy pepperoni.",
+    "price": 16,
+    "imageUrl": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=960&q=82"
+  },
+  {
+    "id": 1,
+    "name": "Tanzi's Smash Burger",
+    "category": "Mains",
+    "description": "Smashed beef, sharp cheddar, crisp lettuce, tomato, and house sauce.",
+    "price": 13.5,
+    "imageUrl": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=960&q=82"
+  },
+  {
+    "id": 7,
+    "name": "Garden Market Salad",
+    "category": "Sides",
+    "description": "Seasonal greens, avocado, tomatoes, seeds, and citrus vinaigrette.",
+    "price": 10.5,
+    "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=960&q=82"
+  },
+  {
+    "id": 9,
+    "name": "Roasted Tomato Soup",
+    "category": "Sides",
+    "description": "Slow-roasted tomatoes blended with basil and a swirl of cream.",
+    "price": 8,
+    "imageUrl": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=960&q=82"
+  },
+  {
+    "id": 8,
+    "name": "Truffle Parmesan Fries",
+    "category": "Sides",
+    "description": "Hand-cut fries finished with parmesan and a touch of truffle.",
+    "price": 7,
+    "imageUrl": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=960&q=82"
+  }
+]
